@@ -12,11 +12,13 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
-![Uploading Screenshot 2026-12-10 213017.png…]()
+
+<img width="531" height="190" alt="Screenshot 2026-12-10 213017" src="https://github.com/user-attachments/assets/69b8b5da-fd1c-46ee-9c03-491cf24ddf38" />
 
 
 ## Output
-![Uploading Screenshot 2026-12-10 213021.png…]()
+<img width="330" height="40" alt="Screenshot 2026-12-10 213021" src="https://github.com/user-attachments/assets/2928b76c-8a47-4ba7-b011-deb6f5a3fb65" />
+
 
 ## Result
 Thus, the Python program to check whether the string "google" is a palindrome was written and executed successfully, and the output was verified.
