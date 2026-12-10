@@ -12,9 +12,11 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
+![Uploading Screenshot 2026-12-10 213017.png…]()
 
-Add code here
 
 ## Output
+![Uploading Screenshot 2026-12-10 213021.png…]()
 
 ## Result
+Thus, the Python program to check whether the string "google" is a palindrome was written and executed successfully, and the output was verified.
